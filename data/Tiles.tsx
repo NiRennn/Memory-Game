@@ -1,0 +1,36 @@
+import { Tiles } from "../types/Tiles.types";
+
+const tiles: Tiles[] = [
+  { id: 1, name: "🍎", color: "#FF4C4C", isFlipped: false, isMatched: false },
+  { id: 2, name: "🍎", color: "#FF4C4C", isFlipped: false, isMatched: false },
+  { id: 3, name: "🍊", color: "#FFA500", isFlipped: false, isMatched: false },
+  { id: 4, name: "🍊", color: "#FFA500", isFlipped: false, isMatched: false },
+  { id: 5, name: "🍌", color: "#FFEB3B", isFlipped: false, isMatched: false },
+  { id: 6, name: "🍌", color: "#FFEB3B", isFlipped: false, isMatched: false },
+  { id: 7, name: "🍇", color: "#8A2BE2", isFlipped: false, isMatched: false },
+  { id: 8, name: "🍇", color: "#8A2BE2", isFlipped: false, isMatched: false },
+  { id: 9, name: "🍓", color: "#FF3366", isFlipped: false, isMatched: false },
+  { id: 10, name: "🍓", color: "#FF3366", isFlipped: false, isMatched: false },
+  { id: 11, name: "🥝", color: "#4CAF50", isFlipped: false, isMatched: false },
+  { id: 12, name: "🥝", color: "#4CAF50", isFlipped: false, isMatched: false },
+  { id: 13, name: "🍍", color: "#FFD700", isFlipped: false, isMatched: false },
+  { id: 14, name: "🍍", color: "#FFD700", isFlipped: false, isMatched: false },
+  { id: 15, name: "🍐", color: "#ADFF2F", isFlipped: false, isMatched: false },
+  { id: 16, name: "🍐", color: "#ADFF2F", isFlipped: false, isMatched: false },
+  { id: 17, name: "🥭", color: "#FFB347", isFlipped: false, isMatched: false },
+  { id: 18, name: "🥭", color: "#FFB347", isFlipped: false, isMatched: false },
+  { id: 19, name: "🫐", color: "#4B0082", isFlipped: false, isMatched: false },
+  { id: 20, name: "🫐", color: "#4B0082", isFlipped: false, isMatched: false },
+  { id: 21, name: "🍒", color: "#DC143C", isFlipped: false, isMatched: false },
+  { id: 22, name: "🍒", color: "#DC143C", isFlipped: false, isMatched: false },
+  { id: 23, name: "🍉", color: "#32CD32", isFlipped: false, isMatched: false },
+  { id: 24, name: "🍉", color: "#32CD32", isFlipped: false, isMatched: false },
+  { id: 25, name: "🍑", color: "#FF69B4", isFlipped: false, isMatched: false },
+  { id: 26, name: "🍑", color: "#FF69B4", isFlipped: false, isMatched: false },
+  { id: 27, name: "🍑", color: "#D2691E", isFlipped: false, isMatched: false },
+  { id: 28, name: "🍑", color: "#D2691E", isFlipped: false, isMatched: false },
+  { id: 29, name: "🍋", color: "#FFF44F", isFlipped: false, isMatched: false },
+  { id: 30, name: "🍋", color: "#FFF44F", isFlipped: false, isMatched: false },
+];
+
+export default tiles;
